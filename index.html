@@ -1,0 +1,44 @@
+<!DOCTYPE HTML>
+
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>CDR Mobility Maps - 20 Days - Senegal</title>
+
+		<!-- <script data-name="BMC-Widget" data-cfasync="false" src="https://cdnjs.buymeacoffee.com/1.0.0/widget.prod.min.js" data-id="bryan.vallejo" data-description="Support me on Buy me a coffee!" data-message="Support the development of more Demos like this. Buy a map to Bryan :)" data-color="#FF5F5F" data-position="left" data-x_margin="18" data-y_margin="18"></script> -->
+
+		<!--link to stylesheet-->
+		<link rel="stylesheet" href="css/map-style.css">
+
+		<!-- link to leaflet stylesheet-->
+		<link rel="stylesheet" href="css/leaflet.css">
+	</head>
+
+	<body>
+		<!--the sequence of elements called matters!-->
+		<!-- title of your map-->
+		<h1> CDR 20 Days Flow for Senegal </h1>
+
+		<!-- division div for the map -->
+		<div id="map"></div>
+
+		<!-- link to leaflet javascript library-->
+		<script src="js/leaflet-src.js"></script>
+
+		<!-- load Esri Leaflet because we want to use an Esri basemap -->
+		<script src="https://unpkg.com/esri-leaflet@2.3/dist/esri-leaflet.js"></script>
+
+		<!-- Load animation tweening lib requirement for CanvasFlowMapLayer -->
+		<script src="https://unpkg.com/@tweenjs/tween.js@18.5.0/dist/tween.umd.js"></script>
+
+		<!-- then load CanvasFlowMapLayer -->
+		<script src="js/CanvasFlowmapLayer.js"></script>
+
+		<!-- link to the files that contains geoJson data
+		<script src="data/top_flows.js" > </script> -->
+
+		<!-- link to main javascript file -->
+		<script src="js/main-movements-senegal.js"></script>
+
+	</body>
+<html>
